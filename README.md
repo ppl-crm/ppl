@@ -1,5 +1,7 @@
 # ppl
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ppl-crm-ppl-92c2d8a2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ppl-crm-ppl-92c2d8a2)
+
 **The personal CRM for you and your AI.**
 
 ppl is a personal CRM for you and the AI assistants you choose. Keep contacts, conversation notes, birthdays and follow-ups together. Work in the browser or authorize an assistant to use the same records.
